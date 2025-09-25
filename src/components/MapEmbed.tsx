@@ -9,7 +9,7 @@ interface MapEmbedProps {
 const MapEmbed = ({ embedIframe, mapUrl }: MapEmbedProps) => {
   return (
     <div className="space-y-4">
-      <div className="map-container relative aspect-[4/3] w-full">
+      <div className="map-container relative aspect-[4/3] w-[240px] md:w-full">
         <div 
           dangerouslySetInnerHTML={{ __html: embedIframe }}
           className="w-full h-full"
