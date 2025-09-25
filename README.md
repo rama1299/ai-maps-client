@@ -3,7 +3,10 @@
 This is the **React + Vite** frontend for the Agentic Maps project.  
 It communicates with the backend API to fetch location data and display maps (OpenStreetMap) extracted by the LLM (Ollama).
 
----
+
+## 🔗 Links
+[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ai-maps-client.vercel.app/)
+
 
 ## Features
 
@@ -13,7 +16,6 @@ It communicates with the backend API to fetch location data and display maps (Op
 - Fully dockerized for easy deployment.
 - Hot-reload during development via Vite dev server.
 
----
 
 ## Environment Variables
 
